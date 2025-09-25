@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu de Bebidas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F5F5F5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .header {
+            background-color: #4CAF50;
+            color: #fff;
+            padding: 20px 0;
+            border-bottom: 5px solid #2E7D32;
+            position: relative;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .back-button {
+            position: absolute;
+            top: 25px;
+            left: 20px;
+            background-color: #FFC107;
+            color: #333;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        .back-button:hover {
+            background-color: #FFD54F;
+        }
+        .menu-list {
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .menu-item {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: left;
+        }
+        .menu-item h3 {
+            margin: 0;
+            color: #2E7D32;
+            font-size: 1.8em;
+        }
+        .menu-item .price {
+            font-weight: bold;
+            color: #4CAF50;
+            font-size: 1.4em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <a href="menu.html" class="back-button"> Regresar</a>
+        <h1>Menú de Bebidas</h1>
+    </div>
+
+    <div class="menu-list">
+        <div class="menu-item">
+            <h3>Limonada con soda/agua</h3>
+            <img src="images.1.jpg" width="200"height"200">
+            <span class="price">Q.10.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Coca Cola</h3>
+            <img src="images.2.jpg" width="200"height"200">
+            <span class="price">Q.10.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Fanta</h3>
+            <img src="images.3.jpg" width="200"height"200">
+            <span class="price">Q.8.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Te frio de durazno</h3>
+            <img src="images.4.jpg" width="200"height"200">
+            <span class="price">Q.15.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Agua pura fria / al tiempo</h3>
+            <img src="images.5.jpg" width="200"height"200">
+            <span class="price">Q.8.00</span>
+        </div>
+    </div>
+
+</body>
+</html>

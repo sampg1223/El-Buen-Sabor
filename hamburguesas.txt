@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu de Hamburguesas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F5F5F5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .header {
+            background-color: #4CAF50;
+            color: #fff;
+            padding: 20px 0;
+            border-bottom: 5px solid #2E7D32;
+            position: relative;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .back-button {
+            position: absolute;
+            top: 25px;
+            left: 20px;
+            background-color: #FFC107;
+            color: #333;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        .back-button:hover {
+            background-color: #FFD54F;
+        }
+        .menu-list {
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .menu-item {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: left;
+        }
+        .menu-item h3 {
+            margin: 0;
+            color: #2E7D32;
+            font-size: 1.8em;
+        }
+        .menu-item p {
+            margin: 5px 0 10px 0;
+        }
+        .menu-item .price {
+            font-weight: bold;
+            color: #4CAF50;
+            font-size: 1.4em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <a href="menu.html" class="back-button"> Regresar</a>
+        <h1>Menu de Hamburguesas</h1>
+    </div>
+
+<video width="440" autoplay muted loop controls> <source src="ham.mp4" type="video/mp4"> Tu navegador no soporta el video. 
+</video>
+
+    <div class="menu-list">
+        <div class="menu-item">
+            <h3>Hamburguesa Americana</h3>
+            <p>Una jugosa hamburguesa con lechuga, tomate y queso cheddar.</p>
+            <img src="images 1.jpg" width="200"height"200">
+            <span class="price">Q.35.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Hamburguesa Iberica</h3>
+            <p>Carne de res, jamon serrano, queso manchego y pimientos asados.</p>
+            <img src="images 2.jpg" width="200"height"200">
+            <span class="price">Q.55.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Hamburguesa Gourmet</h3>
+            <p>Carne de res de alta calidad, queso de cabra, arugula y cebolla caramelizada.</p>
+            <img src="images 3.jpg" width="200"height"200">
+            <span class="price">Q.67.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Hamburguesa de Pollo</h3>
+            <p>Pechuga de pollo a la parrilla, aguacate, tocino y aderezo especial.</p>
+            <img src="images 4.jpg" width="200"height"200">
+            <span class="price">Q.50.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Hamburguesa de Cordero</h3>
+            <p>Carne de cordero sazonada con especias, queso feta y salsa de yogur.</p>
+            <img src="images 5.jpg" width="200"height"200">
+            <span class="price">Q.55.00</span>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Buen Sabor - Menu Principal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F5F5F5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .header {
+            background-color: #4CAF50;
+            color: #fff;
+            padding: 20px 0;
+            border-bottom: 5px solid #2E7D32;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .header h2 {
+            margin-top: 5px;
+            font-size: 1.2em;
+        }
+        .menu-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 40px 20px;
+            gap: 30px;
+        }
+        .menu-item {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            width: 300px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .menu-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        .menu-item a {
+            text-decoration: none;
+            color: #333;
+            display: block;
+        }
+        .menu-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .menu-item h3 {
+            background-color: #FFC107;
+            color: #333;
+            padding: 15px;
+            margin: 0;
+            font-size: 1.5em;
+        }  
+
+        .contador-visitas {
+            margin-top: 30px;
+            font-size: 1.1em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1> <marquee direction="left">El Buen Sabor</marquee> </h1>
+        <h2>Menu Principal</h2>
+    </div>
+
+    <div class="menu-container">
+
+        
+        <div class="menu-item">
+            <a href="hamburguesas.html">
+                <img src="hamburguesas.jpg" alt="Menu de Hamburguesas">
+                <h3>Hamburguesas</h3>
+            </a>
+        </div>
+        
+        <div class="menu-item">
+            <a href="ensaladas.html">
+                <img src="ensaladas.jpg" alt="Menu de Ensaladas">
+                <h3>Ensaladas</h3>
+            </a>
+        </div>
+        
+        <div class="menu-item">
+            <a href="bebidas.html">
+                <img src="bebidas.jpg" alt="Menu de Bebidas">
+                <h3>Bebidas</h3>
+            </a>
+        </div>
+    </div>
+
+    <div class="contador-visitas">
+        <p>Has visitado esta pagina <span id="contador">0</span> veces.</p>
+        <p>Ultima visita: Guatemala <span id="fecha">Nunca</span></p>
+    </div>
+
+<marquee direction="left">
+  <img src="images.jpg" alt="Mi imagen desplazable" width="200"height"200">
+
+<script>
+        // Leer visitas y fecha desde localStorage
+        let visitas = localStorage.getItem('visitas');
+        let ultimaVisita = localStorage.getItem('ultimaVisita');
+
+        // Incrementar contador
+        visitas = visitas ? parseInt(visitas) + 1 : 1;
+
+        // Obtener fecha actual
+        const ahora = new Date();
+        const fechaFormateada = ahora.toLocaleString('es-ES'); // formato regional
+
+        // Guardar datos actualizados
+        localStorage.setItem('visitas', visitas);
+        localStorage.setItem('ultimaVisita', fechaFormateada);
+
+        // Mostrar en el HTML
+        document.getElementById('contador').textContent = visitas;
+        document.getElementById('fecha').textContent = ultimaVisita || 'Primera vez';
+    </script>
+ </marquee>
+</body>
+</html>

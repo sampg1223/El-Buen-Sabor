@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú de Ensaladas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F5F5F5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .header {
+            background-color: #4CAF50;
+            color: #fff;
+            padding: 20px 0;
+            border-bottom: 5px solid #2E7D32;
+            position: relative;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .back-button {
+            position: absolute;
+            top: 25px;
+            left: 20px;
+            background-color: #FFC107;
+            color: #333;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        .back-button:hover {
+            background-color: #FFD54F;
+        }
+        .menu-list {
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .menu-item {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: left;
+        }
+        .menu-item h3 {
+            margin: 0;
+            color: #2E7D32;
+            font-size: 1.8em;
+        }
+        .menu-item p {
+            margin: 5px 0 10px 0;
+        }
+        .menu-item .price {
+            font-weight: bold;
+            color: #4CAF50;
+            font-size: 1.4em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <a href="menu.html" class="back-button"> Regresar</a>
+        <h1>Menu de Ensaladas</h1>
+    </div>
+
+    <div class="menu-list">
+        <div class="menu-item">
+            <h3>Ensalada Mixta</h3>
+            <p>Mezcla de lechugas frescas, tomate, pepino, cebolla y aderezo vinagreta.</p>
+            <img src="images 6.jpg" width="200"height"200">
+            <span class="price">Q.60.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Ensalada Cesar</h3>
+            <p>Lechuga romana, crutones, queso parmesano y aderezo Cesar cremoso.</p>
+            <img src="images 7.jpg" width="200"height"200">
+            <span class="price">Q.75.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Ensalada Griega</h3>
+            <p>Pepino, tomate, cebolla morada, aceitunas y queso feta.</p>
+            <img src="images 8.jpg" width="200"height"200">
+            <span class="price">Q.70.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Ensalada Caprese</h3>
+            <p>Tomate en rodajas, mozzarella fresca, albahaca y un toque de vinagre balsamico.</p>
+            <img src="images 9.jpg" width="200"height"200">
+            <span class="price">Q.75.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Ensalada Nicoise</h3>
+            <p>Atun, frijoles verdes, papas, huevo duro, aceitunas y aderezo a base de mostaza.</p>
+            <img src="images 10.jpg" width="200"height"200">
+            <span class="price">Q.65.00</span>
+        </div>
+        <div class="menu-item">
+            <h3>Ensalada Tabule</h3>
+            <p>Trigo bulgur, tomate, pepino, perejil picado y aderezo de limon.</p>
+            <img src="images 11.jpg" width="200"height"200">
+            <span class="price">Q.65.00</span>
+        </div>
+    </div>
+
+</body>
+</html>
